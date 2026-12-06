@@ -92,16 +92,27 @@ plt.subplot(122);plt.imshow(faceWithGlassesArithmetic[:,:,::-1]);plt.title("With
 
 ```
 ## output:
-![image](https://github.com/user-attachments/assets/aef4004e-4717-49ec-b13f-0c08d311a6b9)
 
-![image](https://github.com/user-attachments/assets/56ec2b71-1082-4b7d-9253-1ad9c9705034)
+<img width="498" height="545" alt="image" src="https://github.com/user-attachments/assets/3c8a2c51-f0f8-474d-92f6-328f4c033ae0" />
 
-![image](https://github.com/user-attachments/assets/ccd38b87-184e-4df4-b0e9-5b6682214b36)
+<img width="1411" height="232" alt="image" src="https://github.com/user-attachments/assets/f383ebed-83ad-42c6-8f7e-3d6510f61fa6" />
 
-![image](https://github.com/user-attachments/assets/083c3e2e-aa77-4159-bc6f-b112ad5dd248)
 
-![image](https://github.com/user-attachments/assets/735765fb-08bf-4a5c-afe6-df24f44c1797)
 
-![image](https://github.com/user-attachments/assets/659f946d-8723-4909-bc89-89cb8357f83a)
+<img width="501" height="498" alt="image" src="https://github.com/user-attachments/assets/ce3f4fa5-2f91-460f-8306-3d20d2995ebd" />
 
-Feel free to fork, contribute, or customize this project for your creative needs!
+<img width="1400" height="207" alt="image" src="https://github.com/user-attachments/assets/e8196d37-279c-4d32-aa40-0aedc27aada2" />
+
+
+<img width="1397" height="737" alt="image" src="https://github.com/user-attachments/assets/42ad723b-25ec-4f3c-b336-4cd0b2a9673f" />
+
+## Applications
+- Digital image processing.
+- Face image augmentation.
+- Computer vision learning.
+- Photo editing and enhancement.
+- Image masking and blending practice.
+
+## Conclusion
+The project successfully demonstrates sunglasses overlay on a face image using OpenCV, NumPy, and Matplotlib. It helps understand image resizing, alpha masking, and arithmetic blending techniques.
+
